@@ -1,0 +1,28 @@
+# Gradle files
+.gradle/
+build/
+
+# Android Studio
+.idea/
+*.iml
+*.apk
+*.aar
+
+# Kotlin
+kotlin-build/
+
+# Local configuration file
+local.properties
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
+
+# Gradle wrapper
+!gradle/wrapper/gradle-wrapper.jar
